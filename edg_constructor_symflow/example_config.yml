@@ -1,0 +1,10 @@
+source_vars: ["event", "request", "req"]
+sink_funcs:
+  - "os.system"
+  - "subprocess.run"
+  - "subprocess.Popen"
+  - "subprocess.call"
+  - "eval"
+  - "exec"
+keep_raw_iac_snippets: false
+max_files: 5000

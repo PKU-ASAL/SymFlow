@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symflow-explorer"
+version = "0.1.0"
+description = "SymFlow Part 2: EDG-guided event-chain generation and trigger-input synthesis"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "SymFlow Authors"}]
+dependencies = [
+  "PyYAML>=6.0"
+]
+
+[project.scripts]
+symflow-explore = "symflow_explorer.cli:main"
+
+[tool.setuptools]
+packages = ["symflow_explorer"]

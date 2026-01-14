@@ -1,0 +1,62 @@
+# Python-specific files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment files
+venv/
+env
+.env
+myenv/
+
+# IDE-specific files
+.vscode/
+пион/
+.idea/
+*.iml
+
+# Package installation files
+pip-log.txt
+pip-debug.log
+
+# Test files
+*.tmp
+*.coverage
+*.log
+/tox/
+
+# Config files
+config.py
+settings.py
+
+# Data files
+/data/
+/tests/data/
+
+# Logs
+log/
+
+# Results
+output/
+**/debug
+**/rust/**/target
+
+# Cache files
+.cache/
+.pytest_cache/
+
+# Node modules (if using npm/yarn)
+node_modules/
+
+# Other files
+*.bak
+*.swap
+*.orig
+*.rej
+*.elf
+
+# test files
+test/*
+!test/*.py
+!test/*.wasm

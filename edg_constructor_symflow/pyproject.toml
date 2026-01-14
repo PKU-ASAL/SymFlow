@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symflow-edg"
+version = "0.1.0"
+description = "EDG constructor for SymFlow: build Event Dependency Graph from IaC + source code"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "SymFlow Authors"}]
+dependencies = [
+  "PyYAML>=6.0",
+  "python-hcl2>=4.3.0"
+]
+
+[project.scripts]
+symflow-edg = "symflow_edg.cli:main"
+
+[tool.setuptools]
+packages = ["symflow_edg", "symflow_edg.code_analyzers", "symflow_edg.iac_parsers"]
